@@ -7,6 +7,7 @@ const bookingList = document.querySelector("#booking-list");
 const formStatus = document.querySelector("#form-status");
 const pickupDateInput = document.querySelector("#pickup-date");
 
+// Bookings are stored only in this browser, as noted on the booking page.
 let bookings = [];
 let storageAvailable = true;
 
@@ -48,6 +49,7 @@ function saveBookings() {
 }
 
 function addBookingDetail(card, label, value) {
+  // Build text nodes instead of injecting customer-provided values as HTML.
   const detail = document.createElement("p");
   const labelElement = document.createElement("strong");
   labelElement.textContent = `${label}: `;
@@ -151,6 +153,7 @@ bookingForm.addEventListener("submit", (event) => {
 
   bookings.unshift(booking);
   if (!saveBookings()) {
+    // Keep the in-memory list unchanged when browser storage rejects the save.
     bookings.shift();
     return;
   }
@@ -164,6 +167,7 @@ bookingForm.addEventListener("reset", () => {
   showStatus("");
 });
 
+// Use the visitor's local date so the minimum stays correct across time zones.
 const today = new Date();
 const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000)
   .toISOString()

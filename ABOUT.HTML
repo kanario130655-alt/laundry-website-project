@@ -17,9 +17,15 @@
           <li><a class="nav-link current" href="ABOUT.HTML" aria-current="page">About us</a></li>
           <li><a class="nav-link" href="SERVICES.HTML">Services &amp; pricing</a></li>
           <li><a class="nav-link" href="ORDERING.HTML">Book a pickup</a></li>
+          <li><a class="nav-link" href="FAQ.HTML">FAQ</a></li>
           <li><a class="nav-link" href="CONTACTS.HTML">Contact</a></li>
         </ul>
       </nav>
+      <!-- Send site-wide searches to the searchable FAQ page. -->
+      <form class="header-search" action="FAQ.HTML" method="get" role="search">
+        <input type="search" name="q" aria-label="Search frequently asked questions" placeholder="Search..." autocomplete="off">
+        <button class="header-search-button" type="submit" aria-label="Search"><span aria-hidden="true">&#128269;</span></button>
+      </form>
       <a class="button button-small" href="ORDERING.HTML">Schedule pickup <span aria-hidden="true">&#8599;</span></a>
     </div>
   </header>
@@ -91,7 +97,7 @@
         <p>Discover the people and care behind our laundry service.</p>
       </div>
       <div class="video-frame">
-        <video id="groupvid" src="group video/536d54dc7527a7f82ee40be9960623c1.mp4" controls></video>
+        <video id="groupvid" src="group video/group vid.mp4" poster="group video/thum.jpeg" controls></video>
         <script>
           const video = document.getElementById('groupvid');
           video.addEventListener('click', () => {
@@ -111,6 +117,11 @@
       <a class="button" href="SERVICES.HTML">Next: Services <span aria-hidden="true">&#8594;</span></a>
     </nav>
   </main>
+
+  <nav class="sticky-page-arrows" aria-label="Quick page navigation">
+    <a href="HOME-PAGE.HTML" aria-label="Back: Home" title="Back: Home">&lt;</a>
+    <a href="SERVICES.HTML" aria-label="Next: Services" title="Next: Services">&gt;</a>
+  </nav>
 
   <footer class="site-footer">
     <a class="brand" href="HOME-PAGE.HTML"><span class="brand-mark" aria-hidden="true">LL</span><span>Legion <span class="brand-light">Laundry</span></span></a>

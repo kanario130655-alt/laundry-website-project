@@ -17,9 +17,15 @@
           <li><a class="nav-link" href="ABOUT.HTML">About us</a></li>
           <li><a class="nav-link current" href="SERVICES.HTML" aria-current="page">Services &amp; pricing</a></li>
           <li><a class="nav-link" href="ORDERING.HTML">Book a pickup</a></li>
+          <li><a class="nav-link" href="FAQ.HTML">FAQ</a></li>
           <li><a class="nav-link" href="CONTACTS.HTML">Contact</a></li>
         </ul>
       </nav>
+      <!-- Send site-wide searches to the searchable FAQ page. -->
+      <form class="header-search" action="FAQ.HTML" method="get" role="search">
+        <input type="search" name="q" aria-label="Search frequently asked questions" placeholder="Search..." autocomplete="off">
+        <button class="header-search-button" type="submit" aria-label="Search"><span aria-hidden="true">&#128269;</span></button>
+      </form>
       <a class="button button-small" href="ORDERING.HTML">Schedule pickup <span aria-hidden="true">&#8599;</span></a>
     </div>
   </header>
@@ -85,6 +91,11 @@
       <a class="button" href="ORDERING.HTML">Next: Book a pickup <span aria-hidden="true">&#8594;</span></a>
     </nav>
   </main>
+
+  <nav class="sticky-page-arrows" aria-label="Quick page navigation">
+    <a href="ABOUT.HTML" aria-label="Back: About us" title="Back: About us">&lt;</a>
+    <a href="ORDERING.HTML" aria-label="Next: Book a pickup" title="Next: Book a pickup">&gt;</a>
+  </nav>
 
   <footer class="site-footer">
     <a class="brand" href="HOME-PAGE.HTML"><span class="brand-mark" aria-hidden="true">LL</span><span>Legion <span class="brand-light">Laundry</span></span></a>
